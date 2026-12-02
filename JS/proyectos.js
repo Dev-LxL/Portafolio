@@ -162,10 +162,26 @@
       "tags": [],
       "image": null,
       "urlVerified": true,
-      "status": "demo"
+      "status": "completed"
+    },
+    {
+      "id": "ecard-impresion-makarron",
+      "name": "eCARD — Impresión Makarron",
+      "headline": [
+        "eCARD",
+        "MAKARRON"
+      ],
+      "description": "Tarjeta digital comercial para servicios de impresión en maquila, con información del negocio y canales de contacto.",
+      "category": "TARJETA COMERCIAL DIGITAL",
+      "publicUrl": "https://dev-lxl.github.io/eCARD-Impresion-Makarron/",
+      "color": "blue",
+      "decoration": "↗",
+      "period": "2026",
+      "tags": [],
+      "image": null,
+      "urlVerified": true,
+      "status": "completed"
     }
-
-
   ];
   const track = document.getElementById('projects-track'), prev = document.getElementById('projects-prev'), next = document.getElementById('projects-next'), position = document.getElementById('projects-position');
   const colors = new Set(['red', 'blue', 'orange']);
